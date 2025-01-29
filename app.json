@@ -1,10 +1,12 @@
 {
   "expo": {
-    "name": "guessit",
-    "slug": "guessit",
-    "version": "1.0.0",
+    "name": "Guess it",
+    "slug": "guess-it",
+    "version": "0.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
+    "backgroundColor": "#121212",
+    "color": "#f1f1f1",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -13,16 +15,26 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.katilkaua.guessit"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.katilkaua.guessit"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e776d1a7-a59c-4512-b3b2-ca26299a8d2f"
+      }
     }
   }
 }
