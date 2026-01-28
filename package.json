@@ -9,7 +9,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~52.0.28",
+    "expo": "~54.0.32",
     "expo-font": "~13.0.3",
     "expo-splash-screen": "~0.29.21",
     "expo-status-bar": "~2.0.1",
